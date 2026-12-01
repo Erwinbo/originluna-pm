@@ -1,0 +1,14 @@
+data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv*/
+.env
+.DS_Store
+
+# 本地数据与代理任务单不入库
+*.db
+*.db-wal
+*.db-shm
+TASK-FOR-DSH-*.md

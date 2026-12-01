@@ -1,0 +1,11 @@
+data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.DS_Store
+tests/
+docs/
+*.md
+!README.md
